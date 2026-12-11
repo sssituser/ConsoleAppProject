@@ -1,5 +1,6 @@
 <Solution>
-  <Project Path="ConsoleApp1/ConsoleApp1.csproj" />
-  <Project Path="ConsoleApp2/ConsoleApp2.csproj" />
-  <Project Path="ConsoleAppProject/ConsoleAppProject.csproj" />
+  <Project Path="ConsoleApp1/ConsoleApp1.csproj" Id="14a4e19e-79b2-4293-8516-fa4963202c52" />
+  <Project Path="ConsoleApp2/ConsoleApp2.csproj" Id="f44c9964-45f6-4b54-972d-cf71c198c310" />
+  <Project Path="ConsoleAppProject/ConsoleAppProject.csproj" Id="9de65198-a693-48ca-8097-6c49aad8c0f7" />
+  <Project Path="OpeatorsConsoleApp/OpeatorsConsoleApp.csproj" Id="150b5e61-7e8f-453a-8417-7bd4a51adfa0" />
 </Solution>

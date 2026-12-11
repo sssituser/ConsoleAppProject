@@ -1,0 +1,103 @@
+﻿InterPolation
+
+int x = 10;
+int y = 20;
+
+x = 20  y = 10;
+CWL($"x = {x}  y = {y}");
+x = 20  y = 10
+
+{}-binging expression
+
+
+
+CWL("x = {x}  y = {y}");
+
+x = {x}  y = {y}
+
+Interpolation : 
+==============
+It is the process binding the values with the string
+along with values.
+In Order bind them we use $ before the string and binding expression {}
+can be used display the value.
+============
+Placeholder
+==============
+"{0}  {1}   {2}..",a,b,c
+
+			Operators
+
+	Arithmetic Operators
+		+ , - , * , / -- Quo  , % - Rem
+	Relational Operators
+		>  , < ,>=, <= , ==, !=
+	Logical Operators
+		Logical And - &&   Logical Or - ||  Logical Not !
+
+
+
+&&- if all the conditions are true the result is true otherwise false
+	con1	con2	con1 && Con2
+	True	True	True
+	True	False	False
+	False	True	False
+	False	False	False
+
+||- if all the cons are false the result is false otherwise it is true.
+
+	con1	con2	con1 || con2
+	false	false	false
+	false	true	true
+	true	false	true
+	true	true	true
+
+!	con1	!con
+	true	false
+	false	true
+
+==================================
+
+
+
+
+
+	Conditional Operators(Ternary Operator)
+		? : is a conditional Operator
+	Assignment Operators
+		= ,  += , -= , *= , /=  , %=
+		
+	Increment  and Decrement Operator
+		++ , --
+	Special Operator
+		,
+	Bitwise Operators
+	Bitwise &
+	Bitwise |
+	bitwise <<
+	bitwise >>
+	bitwise ^
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
