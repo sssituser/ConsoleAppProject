@@ -57,26 +57,96 @@ Placeholder
 	false	true
 
 ==================================
-
-
-
-
-
 	Conditional Operators(Ternary Operator)
 		? : is a conditional Operator
+				
+	  con1 ? smt1 : stm2
+	  stmt1 may be string , or integer , float ,dobule  etc
+	   stmt2 may be string , or integer , float ,dobule  etc
+
+						1. unary opeators :if any operators use only one opernad is called 
+							uary operator.  -10, ++10   8--  
+						2. binary operators : If any operator uses two operands then the operators
+							bineary operator    10+20   5>2  + is binry operator > binary opertors
+						3. Ternary operators : If any operator uses three operands is called 
+							Ternary operaotr
+
+	 con1 - True  compler executes stmt1
+	 con2 - false compler executes stmt2
+
+
+
+
+
+
+
+
 	Assignment Operators
 		= ,  += , -= , *= , /=  , %=
+
+
+
+
+
+
 		
 	Increment  and Decrement Operator
 		++ , --
 	Special Operator
 		,
+
+
 	Bitwise Operators
 	Bitwise &
 	Bitwise |
 	bitwise <<
 	bitwise >>
 	bitwise ^
+
+								software
+									1. CUI or Console App
+									2. GUI or Windwos App
+
+									1. Console.ReadLine():
+										It is an Input method which reads string and returns  a string.
+								
+									2. Console.Read() :
+										It is an Input method which reads ASCII value of the keys.
+									3. Console.ReadKey() :
+										It is an Input method which reads key.
+
+									4. Console.Write()
+									5. Console.WriteLine()
+
+
+									All methods Write/WriteLine Read / ReadLine /Read key belongs
+										to Console Class.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
