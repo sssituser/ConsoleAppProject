@@ -1,0 +1,94 @@
+﻿input methods :
+			Console.ReadLine() :
+				It is used to
+				read a string and returns string
+			Console.Read():
+				It is used read the ASCII values of
+				the keys.
+			Console.ReadKey():
+				It is used read key from the key
+				from the keyword.
+		
+		int.Parse(Cosole.ReadLine())
+		float.Parse(Console.ReadLine())
+
+
+
+	Control Stmts or Conditional stmts on decision making 
+	stmts.
+
+	1. Simple if
+	2. if - else
+	3. Nested - if
+	4. if-else ladder
+	5. Switch
+	6. goto 
+	========================
+	if(con){
+		stmts
+	}
+
+	case 1 : con-True compiler executs stmts
+	case 2 : con-False compiler will not execute stmts
+
+	How many simple if stms can we use in an appliations
+	Any number of simple ifs.
+	
+
+	if - else
+
+	if(con){
+		stmts-1
+	}else{
+		stmts-2
+	}
+
+	case 1: if the con-True compiler executes stmts-1
+	case 2: if the con-False Commpiler executes stmts-2
+
+	case 1 : con-1 True  con-2 - True --> compiler executes smts-1
+	case 2 : con-1 True  con-2 - False --> compiler executes stmts-2
+	case 3 : con-1 False compiler Executes ---> stmts-3
+
+	
+
+	if(con-1){
+
+			if(con-2){
+
+					stmts-1
+			}else{
+
+					stmts-2
+			}
+
+	}else{
+
+					stmts-3
+	}
+
+	// num>0
+	// +ve and single digit num<10
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+				
+				

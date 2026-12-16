@@ -121,7 +121,13 @@ Placeholder
 
 									All methods Write/WriteLine Read / ReadLine /Read key belongs
 										to Console Class.
+					Reading 
 
+
+							int.Parse(Console.ReadLine())
+							float.Parse(Console.ReadLine())
+							double.Parse(Console.ReadLine())
+							byte.Parse(Console.ReadLine())
 
 
 
