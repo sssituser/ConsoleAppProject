@@ -70,6 +70,19 @@
 	// num>0
 	// +ve and single digit num<10
 
+	else if  ladder ?
+	if(con-1){
+		stmt-1
+	}else if(con-2){
+		stmt-2
+	}
+	...
+	...
+	...
+	...
+	else{
+		stmt
+	}
 
 
 
