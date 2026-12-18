@@ -84,6 +84,88 @@
 		stmt
 	}
 
+								Selection Statement
+								---------------------
+
+It is statement which can be used to excute the stmts during the execution as per our
+requirement.
+switch(const){
+	case 1:
+		stmts-1;
+		break;
+	case 2:
+		stmts-2;
+		break;
+		...
+		...
+	default :
+		stmts;
+		break;
+
+}
+										Jumping statement
+It is a statement which can be used to move the compiler during the execution
+as per the requirement.
+
+label:
+stmt1
+stmt2
+....
+goto label;
+
+							Loops or Iterative statements 
+In order execute particular block of staments no of times as per the requirement we
+use loops.
+
+1 . while : It is an Entry Controlled Structure.Since
+while checks the condition before executing the block
+of statements.
+				while(booleanexp)
+				{
+					stmts;
+				}
+
+2. do-while : It is an exit controlled structure ,
+Since the compiler checks the condition after executing
+do block stmts
+
+		do{
+			stmts;
+		}
+		while(cond)
+
+
+
+
+3. for : It is also an entry controlled structure, since
+for checks the condition before executing the stmts.
+			for(initilization;con;++/--)
+			{
+				stmts
+			}
+
+
+4. foreach
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
