@@ -72,17 +72,32 @@ start++;
 
 ===========================================================
 
++ , - , * , /----Quo  ,%---> Rem
+=========================================================
+
 1.Write a program to separate the digits of 2 digit number
-num = 34    out 4 , 3 or 3, 4
+num = 34    3, 4
+
+
 2.Write program to separate the digtis of the given number
 num = 567    7 , 6 , 5    or 5,6,7
+
+
 3.Write a program to count the digits of a given number
 num = 4567  No of digits : is 4
 num = 987   No of digits : 3
 
+
+
+
+
 4.Sum of the digits of given number ?
 num = 123  sum = 6(1+2+3)
 num = 456  sum = 15(4+5+6)
+
+
+
+
 
 5. Find the  mul of the digits of a givenumber
 num = 234   MUl = 24
@@ -97,19 +112,3 @@ num = 768  max digit = 8
 
 9. Write program find the reverse of a given number 
 	num = 657   reverse = 765
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
