@@ -112,3 +112,46 @@ num = 768  max digit = 8
 
 9. Write program find the reverse of a given number 
 	num = 657   reverse = 765
+
+=================
+1. Find the factors of given number ?
+   num = 12    factors = 1,2,3,4,6,12
+   num = 8     factors = 1,,2,4,8
+2. Find the factors count of given number ?
+  num = 12   has 6 factors
+  num = 8    has 4 factors
+3. Find the sum of the factors of a given number ?
+
+	num = 12  factors sum = 1+2+3+4+6+12 => 28
+4. Find the average of the factors of a given number ?
+	num = 12   sum = 28/6 => Avg
+
+5 . Write program to check given number prime or not ?
+	num = 5  
+
+6 . Write a program to check the given number is Perfect number or not ?
+	perfect sum of the factors of a given number equals to the sum
+	num = 6			factors = 1 + 2 + 3 => 6 
+
+7 . Write program to check the given number is strong or not ?
+
+	num = 145     1!+4!+5! = > 1 + 24 + 120 => 145
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
