@@ -12,6 +12,26 @@ from the loop , compiler will execute the stmts which are in block.
 case 2 : con-2 True compiler executes the stmts, again checks the condition if it is true
 compiler executes the stmts until the conidtion is false.
 
+do 
+{
+ stmts;
+
+} while(con);
+
+or
+
+do
+{
+
+ stmts
+}
+while(con);
+
+Do-While loop can be called as Exit Controller Structure.
+	case 1: con-F  compiler executed stmts once, and loop can't repeated
+	case 2: con-T  compiler executes stmts until the con becomes false.
+
+
 
 1. Write a program to generate nums from 1 to given number.
 	num = 5  output : 	1 2 3 4 5
@@ -87,17 +107,9 @@ num = 567    7 , 6 , 5    or 5,6,7
 num = 4567  No of digits : is 4
 num = 987   No of digits : 3
 
-
-
-
-
 4.Sum of the digits of given number ?
 num = 123  sum = 6(1+2+3)
 num = 456  sum = 15(4+5+6)
-
-
-
-
 
 5. Find the  mul of the digits of a givenumber
 num = 234   MUl = 24
@@ -117,9 +129,15 @@ num = 768  max digit = 8
 1. Find the factors of given number ?
    num = 12    factors = 1,2,3,4,6,12
    num = 8     factors = 1,,2,4,8
+
+
+
+
+
 2. Find the factors count of given number ?
   num = 12   has 6 factors
   num = 8    has 4 factors
+
 3. Find the sum of the factors of a given number ?
 
 	num = 12  factors sum = 1+2+3+4+6+12 => 28
@@ -136,6 +154,15 @@ num = 768  max digit = 8
 7 . Write program to check the given number is strong or not ?
 
 	num = 145     1!+4!+5! = > 1 + 24 + 120 => 145
+
+
+	num % 10 => 5                    1*2*3*4*5 => 120
+
+	num = 14
+
+	num%10 = > 4                     1*2*3*4 => 24
+
+	sum == num
 
 
 
