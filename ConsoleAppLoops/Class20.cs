@@ -14,21 +14,21 @@ namespace ConsoleAppLoops
             int num = int.Parse(Console.ReadLine()); // num = 145
             int copy = num;
             int sum = 0;
-            while (num > 0) //14>0-T
+            do //14>0-T
             {
                 int digit = num % 10; // digit = 4
-               
+
                 int start = 1;
                 int fact = 1;
-                while (start <= digit) 
+                do
                 {
                     fact = fact * start;
-                    start++; 
-                }
+                    start++;
+                } while (start <= digit);
                 num = num / 10;
 
                 sum = sum + fact;
-            }
+            } while (num > 0);
             if (copy == sum)
             {
                 Console.WriteLine($"{copy} is a Strong number");

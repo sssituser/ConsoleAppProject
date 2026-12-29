@@ -15,11 +15,14 @@ namespace ConsoleAppLoops
             int start = 1;
             int end = num;
 
-           while(start <= end) // 1<5-T 2<5-T 3<5-T 4<5 5<=5 6<=5-F
+
+
+
+            do
             {
-                Console.WriteLine(start); // 1 2 3 4 5
-                start++; // start = 6
-            }
+                Console.WriteLine(start);
+                start++;
+            } while (start <= end);
 
 
         }

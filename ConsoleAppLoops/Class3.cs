@@ -13,11 +13,11 @@ namespace ConsoleAppLoops
             int num = 10;
             int start = 1;
             int end = num;
-            while (start <= end) // 1<=10-T 2<=10 3<=10 4<=10 10<=10 11<=10
+            do // 1<=10-T 2<=10 3<=10 4<=10 10<=10 11<=10
             {
-                Console.WriteLine(start*3); // 3 6 9  30
+                Console.WriteLine(start * 3); // 3 6 9  30
                 start++; // start = 2 3 4  10 11
-            }
+            } while (start <= end);
         }
     }
 }

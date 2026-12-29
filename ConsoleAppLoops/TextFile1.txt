@@ -33,6 +33,77 @@ Do-While loop can be called as Exit Controller Structure.
 
 
 
+
+syntax :
+          (i)           (ii)  (iv)
+	for(initialization;con;inc/dec)
+	{
+		(iii)
+		stmts;
+
+	}
+
+	Case 1:
+		1. compiler Initializes the variable.
+		2. Checks the condition--False
+		3. compiler will not execute the stmts
+
+	Case 2:
+		1. compiler Initializes the variable.
+		
+		2. Checks the condition--True
+		3. Compiler executes the stmts.
+		4. Compiler Inc/Dec
+		
+		2. Checks the condtion - True
+		3. Compiler executes the stmts.
+		4. Comiler Inc/Dec 
+
+		Compiler Excutes the stmts until the condition is false.
+
+
+
+
+
+
+
+		do
+		{
+		  stmts;
+		}
+		while(con);
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 1. Write a program to generate nums from 1 to given number.
 	num = 5  output : 	1 2 3 4 5
 	num = 10  output : 1,2,3....10
