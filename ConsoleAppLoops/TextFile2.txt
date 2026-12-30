@@ -1,0 +1,2 @@
+﻿Create a console application which generates the numbers
+from 1 to given number using while , do-while and for - loop.

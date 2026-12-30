@@ -33,7 +33,7 @@
     <WarningLevel>4</WarningLevel>
   </PropertyGroup>
   <PropertyGroup>
-    <StartupObject>ConsoleAppLoops.Class28</StartupObject>
+    <StartupObject>ConsoleAppLoops.Class31</StartupObject>
   </PropertyGroup>
   <ItemGroup>
     <Reference Include="System" />
@@ -67,7 +67,10 @@
     <Compile Include="Class26.cs" />
     <Compile Include="Class27.cs" />
     <Compile Include="Class28.cs" />
+    <Compile Include="Class29.cs" />
     <Compile Include="Class3.cs" />
+    <Compile Include="Class30.cs" />
+    <Compile Include="Class31.cs" />
     <Compile Include="Class4.cs" />
     <Compile Include="Class5.cs" />
     <Compile Include="Class6.cs" />
@@ -82,6 +85,7 @@
   </ItemGroup>
   <ItemGroup>
     <Content Include="TextFile1.txt" />
+    <Content Include="TextFile2.txt" />
   </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
